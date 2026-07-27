@@ -1,0 +1,405 @@
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-surface":"#1b1c1c","tertiary-fixed-dim":"#6fd8c8","surface-container":"#f0eded","inverse-primary":"#ffb59d","background":"#fcf9f8","on-secondary":"#ffffff","tertiary":"#006a60","outline":"#8d7168","surface-dim":"#dcd9d9","tertiary-fixed":"#8cf5e4","surface-container-highest":"#e4e2e1","inverse-on-surface":"#f3f0f0","secondary-container":"#db313f","outline-variant":"#e1bfb5","on-surface-variant":"#594139","secondary-fixed":"#ffdad8","secondary-fixed-dim":"#ffb3b1","inverse-surface":"#303030","secondary":"#b7102a","on-background":"#1b1c1c","surface-container-high":"#eae7e7","surface":"#fcf9f8","surface-container-low":"#f6f3f2","on-tertiary-container":"#003933","on-secondary-container":"#fffbff","on-secondary-fixed":"#410007","on-error":"#ffffff","on-primary-fixed":"#390c00","on-error-container":"#93000a","on-tertiary":"#ffffff","on-primary":"#ffffff","surface-cream":"#FFF8F0","on-tertiary-fixed-variant":"#005048","navy-dark":"#2E3B4E","surface-base":"#FFFFFF","primary":"#ab3500","tertiary-container":"#3caa9c","surface-bright":"#fcf9f8","on-secondary-fixed-variant":"#92001c","primary-container":"#ff6b35","primary-fixed-dim":"#ffb59d","surface-variant":"#e4e2e1","surface-tint":"#ab3500","primary-fixed":"#ffdbd0","on-primary-fixed-variant":"#832600","error":"#ba1a1a","on-tertiary-fixed":"#00201c","surface-container-lowest":"#ffffff","on-primary-container":"#5f1900","border-muted":"#E5E5E5","error-container":"#ffdad6"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"section-gap":"48px","gutter":"16px","stack-lg":"24px","stack-sm":"4px","stack-md":"12px","base":"8px","container-margin":"24px"},"fontFamily":{"headline-sm":["Plus Jakarta Sans"],"label-md":["Inter"],"headline-lg-mobile":["Plus Jakarta Sans"],"display-lg":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"body-sm":["Inter"],"body-lg":["Inter"],"label-sm":["Inter"],"body-md":["Inter"]},"fontSize":{"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"label-md":["14px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"600"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","fontWeight":"700"}],"display-lg":["48px",{"lineHeight":"60px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"headline-lg":["32px",{"lineHeight":"40px","fontWeight":"700"}],"body-sm":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"label-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"500"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}]}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Plus+Jakarta+Sans:wght@100..900&display=swap" rel="stylesheet"/></head><body class="bg-surface font-body-md text-on-surface"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 max-w-7xl mx-auto px-container-margin flex items-center justify-between"><div class="flex items-center gap-base"><img alt="Culinary Logic Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4CX40RPsjxPxKGWqhibtC5rIgc_-AMkfQw5aIb2_XrrDILL0E6-sWTSaUskoHtMg8vsxhCYNS1lTQm7_xsjheifE0F0p3jZvr28UVZSfbwib0W-fXw93CqgEyUzY2bpWpKLYD6__AhokIwXYVq8Qy2B1EKaC406jGqht9k553V25g2beWku6e-IYqP0nosWwMWuY5TaSy5NbRuD1TR5uX3aO3EioRAp5hCTd7lQFtmsmFwJ6uIl2mg0nVbOUaUzGYjQsSsnSDn7dU"/><span class="font-headline-sm text-headline-sm text-primary">Culinary Logic</span></div><nav class="hidden md:flex items-center gap-stack-lg" data-active-classes="text-primary font-bold"><a aria-current="page" class="transition-colors text-primary font-bold" data-path="features" href="#">Features</a><a class="text-label-md font-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="pricing" href="#">Pricing</a><a class="text-label-md font-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="resources" href="#">Resources</a><a class="text-label-md font-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="login" href="#">Login</a><a class="bg-primary text-on-primary px-stack-lg py-base rounded-lg text-label-md font-label-md hover:bg-primary-container hover:text-on-primary-container transition-all shadow-sm" data-path="get-started" href="#">Get Started Free</a></nav><div class="flex md:hidden"><span class="material-symbols-outlined">menu</span></div></div></header><main class="w-full pt-16"><div class="flex flex-col w-full">
+<!-- Hero Section -->
+<section class="relative bg-surface-cream overflow-hidden pt-12 md:pt-24 pb-20">
+<div class="absolute top-0 right-0 w-1/3 h-full opacity-10 pointer-events-none">
+<svg class="w-full h-full" viewbox="0 0 400 400">
+<circle cx="350" cy="50" fill="url(#grad1)" r="150"></circle>
+<defs>
+<lineargradient id="grad1" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" style="stop-color:var(--primary);stop-opacity:1"></stop>
+<stop offset="100%" style="stop-color:var(--primary-container);stop-opacity:0.2"></stop>
+</lineargradient>
+</defs>
+</svg>
+</div>
+<div class="max-w-7xl mx-auto px-container-margin grid grid-cols-1 lg:grid-cols-2 gap-stack-lg items-center">
+<div class="flex flex-col gap-stack-lg z-10">
+<div class="flex items-center gap-base">
+<span class="w-12 h-[1px] bg-primary"></span>
+<span class="text-label-md font-label-md uppercase tracking-widest text-primary">Modern Hospitality</span>
+</div>
+<h1 class="text-display-lg font-display-lg text-on-surface">
+          All-in-one <br/>
+<span class="text-primary">Restaurant Management</span> System
+        </h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-lg">
+          Streamline your operations with Online Ordering, QR Menus, Reservations, and real-time Kitchen Dashboards. One platform, total control.
+        </p>
+<div class="flex flex-wrap gap-stack-md pt-stack-md">
+<button class="bg-primary text-on-primary px-10 py-4 rounded-xl text-label-md font-label-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+            Get Started Free
+          </button>
+<button class="flex items-center gap-base bg-surface-base border border-outline-variant text-on-surface px-10 py-4 rounded-xl text-label-md font-label-md hover:bg-surface-container transition-all">
+<span class="material-symbols-outlined text-primary">play_circle</span>
+            Watch Demo
+          </button>
+</div>
+</div>
+<div class="relative mt-12 lg:mt-0">
+<!-- Mockup Tablet -->
+<div class="relative z-20 bg-on-surface p-4 rounded-[2rem] shadow-2xl transform rotate-[-2deg] transition-transform hover:rotate-0 duration-700">
+<div class="bg-surface-base rounded-[1.5rem] overflow-hidden aspect-[4/3] relative">
+<img class="w-full h-full object-cover" data-alt="A sleek digital kitchen display system showing active food orders in a grid. Each order card has a timer, table number, and item list like 'Truffle Burger' and 'Margherita Pizza'. The UI is clean, using soft teal and orange accents, appearing on a high-end tablet screen in a professional kitchen setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBr38jReQFlQuyUfV58prOVhE2MpN85CRQloxPiALEVaVWGi210SRxA0BAe9itYUW3fkUg3BxtkyNg7-THsmysuBLnqzqBV39m-DJqelhqChFGOa8Kcy6SJ1xor3m27kItsZrNy_F5vQVqY3XIofPzrzRN_AQwpgI6M9TFxbLixCORj6Q5J4s1PFFS5-uUWoE1xCz6g6YF3SbpzTlxs9eyE2RP3u6EMGUOsdgIba6e06MpN_DT1Hlvaa8i5EO9zarlrvgw_aDvLkfv"/>
+</div>
+</div>
+<!-- Mockup Mobile Overlap -->
+<div class="absolute -bottom-10 -left-6 md:-left-12 z-30 w-48 md:w-64 bg-on-surface p-3 rounded-[2.5rem] shadow-2xl transform rotate-[6deg] transition-transform hover:rotate-3 duration-500">
+<div class="bg-surface-base rounded-[2rem] overflow-hidden aspect-[9/19.5] relative">
+<img class="w-full h-full object-cover" data-alt="A person's hand holding a modern smartphone, scanning a stylish QR code placed on a wooden restaurant table. The phone screen shows a beautiful digital menu with vibrant food photography of gourmet dishes. Soft bokeh lighting in a cozy restaurant atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZnioT8_Bc6V6jXDVrb9wnrw6vo5yVPzDgp8buqJIqbQzWOtX5rwb5P65aUgZWZpGs73ulTJlkGPHtM3HLcD_SMY_XDLiF1fruxDrrCd3liy6I3opa6dBjrvpYju4gPCyY6loosR7e8wkNpwVeHr-4Z8s2cdaubS02hCkMFR7s8-LwWpn3006XgGc7QQePMy7qi-ACWgQFnzIFGrHGczuN9qICH3FAQy9YWIWwmwDma4VCApNrlcGLny4942Fj1crCeD2VsjIkLsh4"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust Strip -->
+<section class="bg-surface-base py-12 border-y border-surface-container">
+<div class="max-w-7xl mx-auto px-container-margin">
+<p class="text-center text-label-sm font-label-sm text-on-surface-variant uppercase tracking-widest mb-base">Trusted by over 5,000+ establishments worldwide</p>
+<div class="flex flex-wrap justify-center items-center gap-12 opacity-40 grayscale hover:grayscale-0 transition-all duration-500">
+<img class="h-8 w-auto" data-alt="Minimalist logo for a famous burger chain, flat vector style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVbjOVHTPXF0Rn5Se5LO7aPVzcTKlyVpyd2d24JFMLqn_RhYLt-lxcjidpS771T5F6G2N83tbrPqPAvS_7rzKn8-T7QAHSuN0owS6WxgxCO5RDwQ81brKBCj3PJ2aPHbnnoEtzzIb4SnmAv8I4-rp87S88KL6e9SiTyQI9RAri6vfgueKfLcIuV0x8ubVeggIFOQsNIaeMJWdtRlao1fWOA2oXsjFzS07vBZqxkm3hWEchXSU_AQuKArNisX3PeoyV6WwTEZz80kgW"/>
+<img class="h-8 w-auto" data-alt="Elegant script logo for a high-end Italian restaurant, charcoal color." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCghmuliKm87Gt3mwPHkKmibp8gv7wn7WwWFzH1EzOen-DId3lpPyDpLytKv6l1Pf9OgLkh7j0AKCFbZ5cN3Tq2D2TMJVb902HWwSLmQbl4HpWtibRKBPGr6-WmRxyQkZn6hxPle1qsSFySZUHSKOhlVQ51dpFCzTsumHniRfZP1oASIHUxIXeIX3mgwDpE3dwvvUZO6upir-z-rJsXsHFv9-jGnnqrSuggsN_C9H4ROW1-gybt0a4M1j-nfbrusZPI_ntjWQRpHHZy"/>
+<img class="h-8 w-auto" data-alt="Bold geometric logo for a modern sushi bar, flat design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAd7tzGWozPBjD35uNARKLDwX08E_34DGeDh0GRHw4Doew1IaRQ7d6xJtzh6diq1EZTm0-4LK53TQaZaHyQBkYloEItJiG1EUM0rtP2LZntrYtezFasR6LHMk9LQ9Ikjt6EevBrt61eLFFS5uxxAzahhOWiPbFltNTr69RNfNJinw3n3G8CIhw_A10Zn2kbbFEaNx4qOvnYjFVZAhCQSZPvXmV8i5J7rE64H6HtWVpJceUtDur5NMihJfJT3uT99wDzhI00lZ5g0hB_"/>
+<img class="h-8 w-auto" data-alt="Clean typography logo for a global coffee franchise." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAD9svfOZ2OXE1Oh5kz9QRvZWn0UPdFM3z8opF52KDU-LSWxbLTf5eutMWRi48K6GxgOB77EcUePltlQyE5bVUcIcvODWBGnFz2GePVV-09U_0T1_M-xOQSTqVFGnSvpNtpcnMeYxBJKMyuprwkKuCKO_SyNjNDmV1zBqZ0XLq_GAi3BkXVZGywQTuEfKPLBvG3Mq31t63ojbgxN7hyUg3CF865t0HYm58LRVwpDxcX9JrR2hJ4e1d6-_aImr6b7QBU72B6jldSpdH7"/>
+<img class="h-8 w-auto" data-alt="Rustic logo design for an artisan bakery and bistro." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJd5lkBcz38lHIb4WnLtIGWYZwAjQZxVj_90R2wvvTfAw4TD835Kq-2Vcs1r2hQTZU4cGxxvD_3Ixash5H3VNXOdHnHPxGGZO1gsTWxLcNlWiAuQzd5W_vVBzC1HbaYwp3MSiIt4Zwi8Ca3VcCWtzaRebbvg23TCQAc0vI-W5EvO2SAbQjqu5QPe7Zb6fErN89Yr4F0Z0JVh2lS7srMjtl1_FiqXv_sLJlUeFiFNszxq7LDDDHWP-c-tKbd3wkPXF9x3lOGYr6MbfH"/>
+</div>
+</div>
+</section>
+<!-- Features Grid -->
+<section class="bg-surface py-section-gap">
+<div class="max-w-7xl mx-auto px-container-margin">
+<div class="flex flex-col items-center text-center gap-stack-md mb-16">
+<h2 class="text-headline-lg font-headline-lg text-on-surface">Engineered for Operational Excellence</h2>
+<p class="text-body-md font-body-md text-on-surface-variant max-w-2xl">From the front-of-house to the busy kitchen, Culinary Logic provides the tools you need to maximize efficiency and delight guests.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Card 1 -->
+<div class="group bg-surface-base p-stack-lg rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col gap-stack-md border border-transparent hover:border-primary/10">
+<div class="w-12 h-12 rounded-lg bg-primary/5 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">shopping_cart</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Online Ordering</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Launch your own branded web store. Keep 100% of your profits with 0% commission fees.</p>
+</div>
+<!-- Card 2 -->
+<div class="group bg-surface-base p-stack-lg rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col gap-stack-md border border-transparent hover:border-primary/10">
+<div class="w-12 h-12 rounded-lg bg-primary/5 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">qr_code_2</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">QR Code Menu</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Update prices and items in real-time. Provide a contactless, seamless dining experience.</p>
+</div>
+<!-- Card 3 -->
+<div class="group bg-surface-base p-stack-lg rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col gap-stack-md border border-transparent hover:border-primary/10">
+<div class="w-12 h-12 rounded-lg bg-primary/5 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">calendar_today</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Table Reservations</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Smart floor plan management and automated reminders to reduce no-shows by 40%.</p>
+</div>
+<!-- Card 4 -->
+<div class="group bg-surface-base p-stack-lg rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col gap-stack-md border border-transparent hover:border-primary/10">
+<div class="w-12 h-12 rounded-lg bg-primary/5 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">kitchen</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Kitchen Display</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Eliminate paper tickets. Color-coded alerts ensure orders are always served fresh and on time.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Analytics Section -->
+<section class="bg-on-surface py-24 text-on-secondary overflow-hidden relative">
+<div class="absolute inset-0 opacity-10">
+<div class="grid grid-cols-12 h-full">
+<div class="col-span-1 border-r border-surface-base/20"></div>
+<div class="col-span-1 border-r border-surface-base/20"></div>
+<div class="col-span-1 border-r border-surface-base/20"></div>
+<div class="col-span-1 border-r border-surface-base/20"></div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-container-margin grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="flex flex-col gap-stack-lg z-10">
+<div class="inline-flex items-center gap-base px-3 py-1 rounded-full bg-tertiary/20 text-tertiary-fixed border border-tertiary/30 w-fit">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span class="text-label-sm font-label-sm uppercase tracking-widest">Advanced Analytics</span>
+</div>
+<h2 class="text-display-lg font-display-lg">Data-Driven <span class="text-primary-container">Growth</span> Insights</h2>
+<p class="text-body-lg font-body-lg text-surface-container-highest/80">
+          Understand your peak hours, most profitable menu items, and server performance with automated reports that help you make smarter business decisions.
+        </p>
+<div class="grid grid-cols-2 gap-stack-lg mt-stack-md">
+<div class="flex flex-col">
+<span class="text-display-lg font-display-lg text-tertiary-container" id="stat-revenue">+24%</span>
+<span class="text-label-md font-label-md text-surface-container-highest/60">Revenue Growth</span>
+</div>
+<div class="flex flex-col">
+<span class="text-display-lg font-display-lg text-tertiary-container" id="stat-efficiency">15min</span>
+<span class="text-label-md font-label-md text-surface-container-highest/60">Avg. Prep Time Reduction</span>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="bg-surface-base/5 backdrop-blur-xl p-6 rounded-2xl border border-surface-base/10 shadow-2xl">
+<div class="flex items-center justify-between mb-8">
+<h4 class="font-headline-sm text-surface-base">Weekly Revenue Performance</h4>
+<span class="text-tertiary-fixed font-label-md">+12.5% this week</span>
+</div>
+<!-- Mock Chart SVG -->
+<svg class="w-full h-48 overflow-visible" viewbox="0 0 400 200">
+<path d="M0,180 Q50,160 100,120 T200,100 T300,40 T400,20" fill="none" stroke="#3caa9c" stroke-linecap="round" stroke-width="4"></path>
+<path d="M0,180 Q50,160 100,120 T200,100 T300,40 T400,20 V200 H0 Z" fill="url(#chartGrad)" opacity="0.2"></path>
+<defs>
+<lineargradient id="chartGrad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#3caa9c"></stop>
+<stop offset="100%" stop-color="transparent"></stop>
+</lineargradient>
+</defs>
+<circle cx="300" cy="40" fill="#3caa9c" r="6"></circle>
+<text fill="white" font-family="Inter" font-size="12" x="310" y="30">$42,850</text>
+</svg>
+<div class="grid grid-cols-5 mt-4 text-center">
+<span class="text-[10px] text-surface-container-highest/40">MON</span>
+<span class="text-[10px] text-surface-container-highest/40">TUE</span>
+<span class="text-[10px] text-surface-container-highest/40">WED</span>
+<span class="text-[10px] text-surface-container-highest/40">THU</span>
+<span class="text-[10px] text-surface-container-highest/40">FRI</span>
+</div>
+</div>
+<!-- Hover Card -->
+<div class="absolute -bottom-8 -right-8 bg-surface-base p-4 rounded-xl shadow-2xl flex items-center gap-base animate-bounce-slow">
+<div class="w-10 h-10 rounded-full bg-tertiary/10 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined">bolt</span>
+</div>
+<div>
+<div class="text-label-sm text-on-surface-variant">Peak Demand Alert</div>
+<div class="text-label-md font-bold text-on-surface">18:00 - 20:30 Tonight</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- How It Works -->
+<section class="bg-surface-cream py-section-gap">
+<div class="max-w-7xl mx-auto px-container-margin">
+<div class="text-center mb-20">
+<h2 class="text-headline-lg font-headline-lg text-on-surface">Go Live in Minutes</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter relative">
+<!-- Connecting Line (Desktop) -->
+<div class="hidden md:block absolute top-12 left-0 w-full h-[1px] bg-outline-variant z-0"></div>
+<!-- Step 1 -->
+<div class="relative z-10 flex flex-col items-center text-center gap-stack-md group">
+<div class="w-16 h-16 rounded-full bg-surface-base border-4 border-surface-cream shadow-md flex items-center justify-center text-primary text-headline-sm group-hover:bg-primary group-hover:text-on-primary transition-all duration-300">1</div>
+<h4 class="text-headline-sm font-headline-sm">Sign Up</h4>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Create your account and select your venue type.</p>
+</div>
+<!-- Step 2 -->
+<div class="relative z-10 flex flex-col items-center text-center gap-stack-md group">
+<div class="w-16 h-16 rounded-full bg-surface-base border-4 border-surface-cream shadow-md flex items-center justify-center text-primary text-headline-sm group-hover:bg-primary group-hover:text-on-primary transition-all duration-300">2</div>
+<h4 class="text-headline-sm font-headline-sm">Setup Menu</h4>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Import items or use our easy AI menu builder.</p>
+</div>
+<!-- Step 3 -->
+<div class="relative z-10 flex flex-col items-center text-center gap-stack-md group">
+<div class="w-16 h-16 rounded-full bg-surface-base border-4 border-surface-cream shadow-md flex items-center justify-center text-primary text-headline-sm group-hover:bg-primary group-hover:text-on-primary transition-all duration-300">3</div>
+<h4 class="text-headline-sm font-headline-sm">Print QRs</h4>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Generate table-specific codes in one click.</p>
+</div>
+<!-- Step 4 -->
+<div class="relative z-10 flex flex-col items-center text-center gap-stack-md group">
+<div class="w-16 h-16 rounded-full bg-surface-base border-4 border-surface-cream shadow-md flex items-center justify-center text-primary text-headline-sm group-hover:bg-primary group-hover:text-on-primary transition-all duration-300">4</div>
+<h4 class="text-headline-sm font-headline-sm">Take Orders</h4>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Receive orders instantly on your kitchen dashboard.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Pricing -->
+<section class="bg-surface py-section-gap">
+<div class="max-w-7xl mx-auto px-container-margin">
+<div class="text-center mb-16 flex flex-col gap-stack-sm">
+<h2 class="text-headline-lg font-headline-lg">Simple, Transparent Pricing</h2>
+<p class="text-body-md text-on-surface-variant">Choose the plan that fits your kitchen's scale.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-stack-lg max-w-5xl mx-auto">
+<!-- Basic -->
+<div class="bg-surface-base p-stack-lg rounded-2xl shadow-sm flex flex-col gap-stack-lg">
+<div>
+<h4 class="text-headline-sm font-headline-sm">Basic</h4>
+<div class="mt-base flex items-baseline gap-base">
+<span class="text-headline-lg font-headline-lg">$49</span>
+<span class="text-on-surface-variant text-body-sm">/mo</span>
+</div>
+</div>
+<ul class="flex flex-col gap-base border-t border-surface-container pt-stack-lg">
+<li class="flex gap-base items-center text-body-sm"><span class="material-symbols-outlined text-primary text-base">check_circle</span> QR Digital Menu</li>
+<li class="flex gap-base items-center text-body-sm"><span class="material-symbols-outlined text-primary text-base">check_circle</span> Up to 10 Tables</li>
+<li class="flex gap-base items-center text-body-sm text-on-surface-variant opacity-50"><span class="material-symbols-outlined text-base">cancel</span> Kitchen Display System</li>
+<li class="flex gap-base items-center text-body-sm text-on-surface-variant opacity-50"><span class="material-symbols-outlined text-base">cancel</span> Online Payments</li>
+</ul>
+<button class="w-full py-3 rounded-lg border border-outline text-on-surface font-label-md hover:bg-surface-container transition-all mt-auto">Get Started</button>
+</div>
+<!-- Pro -->
+<div class="bg-surface-base p-stack-lg rounded-2xl shadow-xl flex flex-col gap-stack-lg border-2 border-primary relative transform scale-105">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-on-primary px-4 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest">Most Popular</div>
+<div>
+<h4 class="text-headline-sm font-headline-sm">Pro</h4>
+<div class="mt-base flex items-baseline gap-base">
+<span class="text-headline-lg font-headline-lg">$99</span>
+<span class="text-on-surface-variant text-body-sm">/mo</span>
+</div>
+</div>
+<ul class="flex flex-col gap-base border-t border-surface-container pt-stack-lg">
+<li class="flex gap-base items-center text-body-sm"><span class="material-symbols-outlined text-primary text-base">check_circle</span> Everything in Basic</li>
+<li class="flex gap-base items-center text-body-sm"><span class="material-symbols-outlined text-primary text-base">check_circle</span> Unlimited Tables</li>
+<li class="flex gap-base items-center text-body-sm"><span class="material-symbols-outlined text-primary text-base">check_circle</span> Kitchen Display App</li>
+<li class="flex gap-base items-center text-body-sm"><span class="material-symbols-outlined text-primary text-base">check_circle</span> Online Ordering Portal</li>
+</ul>
+<button class="w-full py-3 rounded-lg bg-primary text-on-primary font-label-md hover:bg-primary-container hover:text-on-primary-container transition-all mt-auto shadow-md">Select Pro</button>
+</div>
+<!-- Enterprise -->
+<div class="bg-surface-base p-stack-lg rounded-2xl shadow-sm flex flex-col gap-stack-lg">
+<div>
+<h4 class="text-headline-sm font-headline-sm">Enterprise</h4>
+<div class="mt-base flex items-baseline gap-base">
+<span class="text-headline-lg font-headline-lg">Custom</span>
+</div>
+</div>
+<ul class="flex flex-col gap-base border-t border-surface-container pt-stack-lg">
+<li class="flex gap-base items-center text-body-sm"><span class="material-symbols-outlined text-primary text-base">check_circle</span> Everything in Pro</li>
+<li class="flex gap-base items-center text-body-sm"><span class="material-symbols-outlined text-primary text-base">check_circle</span> Multi-location Support</li>
+<li class="flex gap-base items-center text-body-sm"><span class="material-symbols-outlined text-primary text-base">check_circle</span> Custom API Integration</li>
+<li class="flex gap-base items-center text-body-sm"><span class="material-symbols-outlined text-primary text-base">check_circle</span> 24/7 Account Manager</li>
+</ul>
+<button class="w-full py-3 rounded-lg border border-outline text-on-surface font-label-md hover:bg-surface-container transition-all mt-auto">Talk to Sales</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="bg-surface-cream py-section-gap">
+<div class="max-w-7xl mx-auto px-container-margin">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter">
+<!-- Quote 1 -->
+<div class="bg-surface-base p-8 rounded-2xl shadow-sm border border-outline-variant/30 flex flex-col gap-stack-md italic">
+<div class="flex gap-1 mb-base">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-body-md text-on-surface">"Culinary Logic changed the way we operate. Our kitchen error rate dropped to near zero within the first month. Best investment we've made."</p>
+<div class="mt-auto pt-stack-md flex items-center gap-base not-italic">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Portrait of a smiling professional chef in a white uniform, warm kitchen lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuChKSLxXugbWoEgh2Rk9I7uyMhD4q2_-4t5muhOlhUH6UzykinKyrBrMnhiPO94zP1JLnUyx33GRD-QTf1TWN4SluWU7r3pYYOgfI3iENXC4B9yBHJRFggJoK5Psnta7T8V1wLjpGoY9xoG6D6yu4p05xAPLO4j6Lz1Hwzu_gIzEBprnP44FgfrUUvR7VIZVymD6xBMFOZ18YxXJf7eE-Vk9DBD4sRGQKz5p9jIJNJhkUpOUapORclaI-LGEPqA40cifvs8MVVLpfOL"/>
+</div>
+<div>
+<div class="font-bold text-on-surface">Marco Rossi</div>
+<div class="text-body-sm text-on-surface-variant">Owner, Bella Italia</div>
+</div>
+</div>
+</div>
+<!-- Quote 2 -->
+<div class="bg-surface-base p-8 rounded-2xl shadow-sm border border-outline-variant/30 flex flex-col gap-stack-md italic">
+<div class="flex gap-1 mb-base">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-body-md text-on-surface">"The QR menu system is so intuitive. Our customers love ordering from their phones, and our average table turnover is 15% faster now."</p>
+<div class="mt-auto pt-stack-md flex items-center gap-base not-italic">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Portrait of a young woman business owner in a stylish urban cafe setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeV7TmJdCKEgEid7sPcJ55wngmhEFgPqretpIrVe0Nt-jE4YO8DpvKa4za3b15nUG9b5lkjvemUrgWFAeanIIXyIVKseRyPorV8qovnRIawD_yZJD3y5qE4mEeP4p5KLaIBQC1PEGyQZEXFevkCxTrRYet2-ZCYjLn7t_z_jrFpAgvU_AhdzzPU96Lkw3cVlRRf4gMEGlaJ36I0U1VlzbS38SxRQ2LwrxbB53IBJEUETfZdiiPKggwR24kDEgkV0gyc1AvyrWTWRxy"/>
+</div>
+<div>
+<div class="font-bold text-on-surface">Sarah Jenkins</div>
+<div class="text-body-sm text-on-surface-variant">Founder, Brew & Bite</div>
+</div>
+</div>
+</div>
+<!-- Quote 3 -->
+<div class="bg-surface-base p-8 rounded-2xl shadow-sm border border-outline-variant/30 flex flex-col gap-stack-md italic">
+<div class="flex gap-1 mb-base">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-body-md text-on-surface">"Reporting used to take me hours every Sunday. Now I have a live dashboard on my phone. Pure logic, truly culinary."</p>
+<div class="mt-auto pt-stack-md flex items-center gap-base not-italic">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Portrait of a middle-aged man in a casual blazer, professional hospitality manager look." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHbDvUfYWboOP4544MSU1dUL9RJnB8c-gwNfXx6Ew9HEGDyww8xIPtBvTqFxDThKl_oo9qM1j7n9hz0QvAlWEuBkA0EAYA2Rob_xFURaiRsQmECxvnW4kVaDQ8FLh-484__VyFReDl2pqpKtyjIyE9jwkYGn1tEkfHgAYGTBIm0Rf7Xk_zncITG1bNBWuRdunx7Lq6phBso1KDw6MzV_A1R639E0JzmNldLmG9nXVLidE1D7m916R64Y8S2mVp10waM98uhIA6wDWk"/>
+</div>
+<div>
+<div class="font-bold text-on-surface">David Chen</div>
+<div class="text-body-sm text-on-surface-variant">GM, The Steakhouse Group</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="bg-primary py-24 relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-r from-primary to-primary-container opacity-50"></div>
+<div class="max-w-7xl mx-auto px-container-margin relative z-10 text-center flex flex-col items-center gap-stack-lg">
+<img alt="Logo" class="h-16 w-auto brightness-0 invert mb-base" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4CX40RPsjxPxKGWqhibtC5rIgc_-AMkfQw5aIb2_XrrDILL0E6-sWTSaUskoHtMg8vsxhCYNS1lTQm7_xsjheifE0F0p3jZvr28UVZSfbwib0W-fXw93CqgEyUzY2bpWpKLYD6__AhokIwXYVq8Qy2B1EKaC406jGqht9k553V25g2beWku6e-IYqP0nosWwMWuY5TaSy5NbRuD1TR5uX3aO3EioRAp5hCTd7lQFtmsmFwJ6uIl2mg0nVbOUaUzGYjQsSsnSDn7dU"/>
+<h2 class="text-display-lg font-display-lg text-on-primary max-w-3xl">Ready to revolutionize your restaurant's workflow?</h2>
+<p class="text-body-lg font-body-lg text-on-primary/80 max-w-xl">Join thousands of operators who have scaled their business with Culinary Logic.</p>
+<div class="flex flex-wrap justify-center gap-stack-md pt-stack-md">
+<button class="bg-surface-base text-primary px-12 py-5 rounded-xl text-label-md font-label-md hover:shadow-2xl hover:scale-105 transition-all">Start Your 14-Day Free Trial</button>
+<button class="bg-primary-container/20 border border-on-primary text-on-primary px-12 py-5 rounded-xl text-label-md font-label-md hover:bg-primary-container/40 transition-all">Book a Personalized Demo</button>
+</div>
+<p class="text-label-sm font-label-sm text-on-primary/60 mt-stack-md">No credit card required. Cancel anytime.</p>
+</div>
+</section>
+</div>
+<style>
+  @keyframes bounce-slow {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+  .animate-bounce-slow {
+    animation: bounce-slow 4s ease-in-out infinite;
+  }
+</style>
+<script>
+  // Simple Counter Animation for Stats
+  function animateValue(obj, start, end, duration, prefix = '', suffix = '') {
+    let startTimestamp = null;
+    const step = (timestamp) => {
+      if (!startTimestamp) startTimestamp = timestamp;
+      const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+      const val = Math.floor(progress * (end - start) + start);
+      obj.innerHTML = prefix + val + suffix;
+      if (progress < 1) {
+        window.requestAnimationFrame(step);
+      }
+    };
+    window.requestAnimationFrame(step);
+  }
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        if (entry.target.id === 'stat-revenue') {
+          animateValue(entry.target, 0, 24, 2000, '+', '%');
+        } else if (entry.target.id === 'stat-efficiency') {
+          animateValue(entry.target, 30, 15, 2000, '', 'min');
+        }
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  const revStat = document.getElementById('stat-revenue');
+  const effStat = document.getElementById('stat-efficiency');
+  if(revStat) observer.observe(revStat);
+  if(effStat) observer.observe(effStat);
+</script></main><footer class="w-full bg-[#2B2B2B] py-section-gap text-white"><div class="max-w-7xl mx-auto px-container-margin grid grid-cols-1 md:grid-cols-4 gap-section-gap"><div class="flex flex-col gap-stack-md"><div class="flex items-center gap-base"><img alt="Logo" class="h-6 w-auto brightness-0 invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4CX40RPsjxPxKGWqhibtC5rIgc_-AMkfQw5aIb2_XrrDILL0E6-sWTSaUskoHtMg8vsxhCYNS1lTQm7_xsjheifE0F0p3jZvr28UVZSfbwib0W-fXw93CqgEyUzY2bpWpKLYD6__AhokIwXYVq8Qy2B1EKaC406jGqht9k553V25g2beWku6e-IYqP0nosWwMWuY5TaSy5NbRuD1TR5uX3aO3EioRAp5hCTd7lQFtmsmFwJ6uIl2mg0nVbOUaUzGYjQsSsnSDn7dU"/> <span class="font-headline-sm text-headline-sm">Culinary Logic</span></div><p class="text-body-sm font-body-sm text-gray-400">The backbone of modern hospitality management.</p></div><div class="flex flex-col gap-stack-md"><h4 class="font-label-md text-label-md uppercase tracking-wider text-gray-300">Product</h4><a class="text-body-sm font-body-sm text-gray-400 hover:text-white" href="#">Kitchen Display</a><a class="text-body-sm font-body-sm text-gray-400 hover:text-white" href="#">Inventory</a><a class="text-body-sm font-body-sm text-gray-400 hover:text-white" href="#">Analytics</a></div><div class="flex flex-col gap-stack-md"><h4 class="font-label-md text-label-md uppercase tracking-wider text-gray-300">Support</h4><a class="text-body-sm font-body-sm text-gray-400 hover:text-white" href="#">Help Center</a><a class="text-body-sm font-body-sm text-gray-400 hover:text-white" href="#">Contact Us</a><a class="text-body-sm font-body-sm text-gray-400 hover:text-white" href="#">Status</a></div><div class="flex flex-col gap-stack-md"><h4 class="font-label-md text-label-md uppercase tracking-wider text-gray-300">Stay Updated</h4><p class="text-body-sm font-body-sm text-gray-400">Join our weekly newsletter.</p><div class="flex gap-stack-sm"><input class="bg-white/10 border border-white/20 rounded-lg px-stack-md py-2 text-sm w-full outline-none focus:border-primary-container" placeholder="Email address" type="email"/><button class="bg-primary text-on-primary px-stack-md py-2 rounded-lg text-sm font-bold">Join</button></div></div></div><div class="max-w-7xl mx-auto px-container-margin mt-section-gap pt-stack-lg border-t border-white/10 text-center text-body-sm text-gray-500">© 2024 Culinary Logic. All rights reserved.</div></footer></body></html>
